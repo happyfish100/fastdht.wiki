@@ -70,11 +70,11 @@ base_path= /fastdht
 vim /etc/fdfs/storage.conf
 #是否检测上传文件已经存在。如果已经存在，则不存在文件内容，建立一个索引链接以节省磁盘空间
 line 195:  check_file_duplicate=1
-# 当上个参数设定为1时 ， 在FastDHT中的命名空间
+#当上个参数设定为1时 ， 在FastDHT中的命名空间
 line 206:  key_namespace=FastDFS
 #长连接配置选项，如果为0则为短连接 1为长连接
 line 210  keep_alive=1 
-#可以通过 #include filename 方式来加载 FastDHT servers 的配置
+#可以通过'#include filename'方式来加载 FastDHT servers 的配置
 line 217:  #include /etc/fdht/fdht_servers.conf
 ```
 
