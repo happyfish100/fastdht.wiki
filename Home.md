@@ -11,7 +11,7 @@
 ```
 yum install make cmake gcc gcc-c++
 cd /usr/local/src
-``
+```
 ### ①安装libfastcommon   (安装FastDFS应该已经装了。无需重复安装)
 ```
 unzip libfastcommon-master.zip
