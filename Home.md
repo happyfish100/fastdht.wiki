@@ -20,7 +20,7 @@ cd libfastcommon-master
 ### ②安装 Berkeley DB
 ```
 wget http://download.oracle.com/berkeley-db/db-6.2.32.tar.gz
-cd /usr/local/src/db-6.0.30/ build_unix/
+cd /usr/local/src/db-6.0.30/build_unix/
 chmod 777 ../dist/configure
 ../dist/configure --prefix=/usr/local/db-6.2.32
 make && make install
