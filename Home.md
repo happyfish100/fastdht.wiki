@@ -100,12 +100,14 @@ netstat -an | grep 11411
 （注意：要先启动FastDHT。在启动storage，才能使文件去重功能生效。）
 ```
 ##4、设置FastDHT开机自启
+```
 `vi /etc/rc.local  `
 加入以下配置：
 `fdhtd /etc/fdht/fdhtd.conf`
 如果开启自启不生效，可能是centOS找不到fdhtd文件。建议把全路径写上：`/usr/local/bin/fdhtd /etc/fdht/fdhtd.conf`
 执行命令，使之生效：
 `chmod +x /etc/rc.local `
+```
 ## 5、验证
        多次执行命令来上传同一个文件：` fdfs_upload_file /etc/fdfs/client.conf /usr/local/src/nginx-1.15.4.tar.gz`
        在../fastdfs/storage/data/00/01目录，存在多个软连接，说明FastDHT文件去重功能已经成功实现
