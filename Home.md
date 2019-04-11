@@ -82,7 +82,8 @@ line 217:  #include /etc/fdht/fdht_servers.conf
 
 ##1、启动命令：
 ```
-fdhtd /etc/fdhtd/fdhtd.conf
+cp fdhtd /etc/init.d/
+/etc/init.d/fdhtd /etc/fdhtd/fdhtd.conf
 ```
 ##2、重启命令：
 ```
