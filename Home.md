@@ -38,11 +38,10 @@ cd fastdht-master
 最后会在/usr/local/bin生成安装后的文件，在/etc/fdht下生成配置文件。
 
 # 二、环境配置
-
 ## 1、创建目录
 ```
     mkdir /fastdht
-``
+```
 ## 2、修改fdhtd.conf文件
 ```
 vim /etc/fdht/fdhtd.conf
