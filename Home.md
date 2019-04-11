@@ -66,6 +66,7 @@ base_path= /fastdht
 #include /etc/fdht/fdht_servers.conf #注意： #和include之间没有空格）
 ```
 ## 5、修改storage.conf文件
+
 ```
 vim /etc/fdfs/storage.conf
 #是否检测上传文件已经存在。如果已经存在，则不存在文件内容，建立一个索引链接以节省磁盘空间
