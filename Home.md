@@ -99,10 +99,10 @@ ldconfig
 ## 5、再次执行`ldd /usr/local/bin/fdhtd`
 ## 6、再次启动FastDHT
 `fdhtd /etc/fdht/fdhtd.conf`
-7、查看端口是否启动
+##7、查看端口是否启动
 `netstat -an | grep 11411`
 （注意：要先启动FastDHT。在启动storage，才能使文件去重功能生效。）
-8、设置FastDHT开机自启
+##8、设置FastDHT开机自启
 `vi /etc/rc.local  `
 加入以下配置：
 `fdhtd /etc/fdht/fdhtd.conf`
