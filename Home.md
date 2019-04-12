@@ -1,6 +1,6 @@
 
 # FastHT
-## 一、前言
+## 一、简介
 FastDHT 是一个高性能的分布式哈希系统 (DHT) ，使用 Berkeley DB 做数据存储，使用 libevent 做网络IO处理，
 提供 Java 版的客户端接口包。适合用来存储用户在线、会话等小数据量信息。
 
