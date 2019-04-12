@@ -69,7 +69,7 @@ cd fastdht
 ```
 vim /etc/fdht/fdhtd.conf
 port=11411
-base_path=/fastdht
+base_path=/home/fastdht
 #include /etc/fdht/fdht_servers.conf
 ```
 ### 3、修改fdht_servers.conf文件
