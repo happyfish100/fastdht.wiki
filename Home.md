@@ -134,7 +134,7 @@ chmod +x /etc/rc.local
 ### 5、验证
 ```
   #多次执行命令来上传同一个文件：
-       upload_file /etc/fdfs/client.conf /usr/local/src/nginx-1.15.4.tar.gz
+       fdfs_upload_file  /etc/fdfs/client.conf /usr/local/src/nginx-1.15.4.tar.gz
         > group1/M00/00/00/rBEAA1yus8GAIL_xAA-itk0Lx9Y.tar.gz
    # 在fdfs/storage/data目录，存在多个软连接，说明FastDHT文件去重功能已经成功实现。
        ll  /home/dfs/data/00/00
